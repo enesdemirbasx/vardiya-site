@@ -18,9 +18,9 @@ hr{border:0;border-top:1px solid #dcd4c5;margin:40px 0}
 </head>
 <body><main>
 <h1>Gizlilik Politikası</h1>
-<p class="muted">Vardiya · Yürürlük: 15 Aralık 2026 · Taslak; hukuki inceleme önerilir.</p>
+<p class="muted">Vardiya · Yürürlük: 18 Aralık 2026 · Taslak; hukuki inceleme önerilir.</p>
 
-<p>Vardiya varsayılan olarak tamamen cihazında çalışır. Takvimin, notların, fazla mesain, düzenlerin ve yedeklerin cihazında kalır. Ağ yalnızca isteğe bağlı sosyal özellikleri açtığında ve yalnızca kendi Supabase projemize kullanılır.</p>
+<p>Vardiya varsayılan olarak cihazında çalışır. Takvimin, notların, fazla mesain, düzenlerin ve yedeklerin cihazında kalır. Ağ; isteğe bağlı sosyal özellikler için Supabase, isteğe bağlı satın almalar için mağaza/RevenueCat ve isteğe bağlı reklamlar için Google AdMob tarafından kullanılır. Notların, gün bazlı fazla mesain, vardiya ve sosyal verilerin reklam SDK’sına verilmez.</p>
 
 <h2>Toplanan veriler</h2>
 <ul>
@@ -30,6 +30,8 @@ hr{border:0;border-top:1px solid #dcd4c5;margin:40px 0}
 <li><b>Paylaşılan vardiyalar:</b> tür kodu/adı/rengi/kategorisi/saati ve gün. Notlar ve gün bazlı fazla mesai asla yüklenmez.</li>
 <li><b>İstatistik:</b> yalnızca açık rıza varsa aylık toplamlar (gün, süre, gece, izin, fazla mesai).</li>
 <li><b>Güvenlik:</b> engeller, şikâyetler, istatistik görüntüleme ve işyeri denetim kaydı.</li>
+<li><b>Premium:</b> satın alma durumu ve makbuz doğrulaması mağaza ile RevenueCat üzerinden işlenir; promo/TestFlight kodları Supabase hesabına bağlanır.</li>
+<li><b>Reklam (isteğe bağlı):</b> yalnızca reklamların açık olduğu sürümlerde ve Premium/reklamsız olmayan kullanıcılarda Google AdMob; cihaz kimliği, yaklaşık konum, reklam etkileşimi ve tanılama verileri işleyebilir. Varsayılan olarak kişiselleştirilmemiş reklam (NPA) kullanılır; IDFA/ATT ve reklam amaçlı profilleme yoktur. Reklam tercihleri Ayarlar’dan yönetilir.</li>
 </ul>
 
 <h2>Amaç ve hukuki dayanak</h2>
@@ -45,7 +47,7 @@ hr{border:0;border-top:1px solid #dcd4c5;margin:40px 0}
 <p>Erişim, düzeltme, silme, kısıtlama, taşınabilirlik ve rızayı geri çekme haklarınız vardır. Uygulama içinden sosyal verinizi JSON olarak kopyalayabilir ve hesabınızı silebilirsiniz. Başvuru: <b>enesdemirbas1984@gmail.com</b>.</p>
 
 <h2>Alıcılar</h2>
-<p>Yalnızca Supabase altyapısı kullanılır. Reklam ağı, analitik veya üçüncü taraf izleyici yoktur. Mağaza satın almaları yalnızca ilgili mağaza tarafından işlenir.</p>
+<p>Supabase (sosyal özellikler ve premium kod/eşleştirme), Apple App Store / Google Play (satın almalar), RevenueCat (satın alma ve yetki yönetimi) ve yalnızca reklamlar yapılandırıldığında Google AdMob + UMP (kişiselleştirilmemiş reklam) kullanılır. Analitik veya üçüncü taraf izleyici yoktur. Premium/reklamsız kullanıcılarda reklam SDK’sı başlatılmaz.</p>
 
 <h2>Güvenlik</h2>
 <p>Tüm sosyal tablolar istemciye kapalıdır; erişim yetki kontrollü sunucu işlevlerinden geçer. Trafik TLS ile şifrelenir; servis anahtarı istemcide bulunmaz.</p>
@@ -55,10 +57,11 @@ hr{border:0;border-top:1px solid #dcd4c5;margin:40px 0}
 
 <hr>
 <h1>Privacy Policy (English)</h1>
-<p>Vardiya runs entirely on your device by default. Your calendar, notes, overtime, patterns and backups stay on the device. The network is used only for optional social features and only with our own Supabase project.</p>
+<p>Vardiya works on your device. Your calendar, notes, overtime, patterns and backups stay on the device. Network access is used for optional social features (Supabase), optional purchases (App Store/Google Play and RevenueCat) and optional ads (Google AdMob). Notes, daily overtime, shift and social data are never shared with the ad SDK.</p>
 <p>Social data includes display name, username, avatar colour, language, time zone, optional email/Apple/Google identity, friendships, sharing levels, workplace membership and roles, consents, shared shift type/day data, and monthly totals only with explicit consent. Notes and daily overtime are never uploaded.</p>
 <p>Visibility levels are off, availability and shift. Effective workplace visibility is the minimum of the member's level and workplace policy. Manager statistics cover consenting members only and are deleted when consent is withdrawn.</p>
 <p>You can remove friends, block/report, export your social data as JSON and delete your account in the app. Account deletion removes server data; the local calendar stays. Contact: <b>enesdemirbas1984@gmail.com</b>.</p>
-<p>Only Supabase is used. No ad network, analytics or third-party tracker. Traffic uses TLS. Social tables are closed to clients and accessed only through authorised server functions.</p>
+<p>Recipients: Supabase (social features and premium code sync), Apple App Store / Google Play (purchases), RevenueCat (purchase and entitlement management) and, only when ads are configured, Google AdMob + UMP for non-personalized ads. No analytics or third-party tracker. The ad SDK is never started for Premium or ad-free users. Premium purchase data and promo codes are kept only as long as needed; ad choices can be managed in Settings.</p>
+<p>Traffic uses TLS. Social tables are closed to clients and accessed only through authorised server functions.</p>
 <p class="muted">This page is a product draft and not legal advice.</p>
 </main></body></html>
